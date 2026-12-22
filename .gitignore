@@ -1,0 +1,8 @@
+# ไฟล์ที่สร้างขึ้นเองตอน build
+firmware/.pio/
+firmware/.vscode/
+
+# ไฟล์ที่มีรหัสผ่านหรือข้อมูลเครื่องจริง ห้ามขึ้น GitHub
+# (ดูตัวอย่างใน *.example.h)
+firmware/src/secrets.h
+firmware/src/devices.h
